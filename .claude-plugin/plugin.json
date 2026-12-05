@@ -1,7 +1,7 @@
 {
   "name": "granite",
   "displayName": "Granite",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Search, read, file and organize the documents in your Granite vault from Claude: bills, tax forms, insurance policies, IDs, receipts and notes.",
   "author": {
     "name": "Granite",
