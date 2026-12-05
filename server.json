@@ -3,7 +3,7 @@
   "name": "co.granite/granite",
   "title": "Granite",
   "description": "Search, read, file and organize the documents in your Granite vault.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://granite.co",
   "repository": {
     "url": "https://github.com/Ordinary-Systems/granite-connectors",
@@ -11,9 +11,9 @@
   },
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/Ordinary-Systems/granite-connectors/main/assets/logo.png",
+      "src": "https://granite.co/web-app-manifest-512x512.png",
       "mimeType": "image/png",
-      "sizes": ["1024x1024"]
+      "sizes": ["512x512"]
     }
   ],
   "remotes": [

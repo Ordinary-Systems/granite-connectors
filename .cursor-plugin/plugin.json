@@ -9,6 +9,5 @@
   "homepage": "https://granite.co/docs/mcp",
   "repository": "https://github.com/Ordinary-Systems/granite-connectors",
   "license": "MIT",
-  "keywords": ["documents", "vault", "paperwork", "taxes", "receipts", "invoices"],
-  "logo": "assets/logo.png"
+  "keywords": ["documents", "vault", "paperwork", "taxes", "receipts", "invoices"]
 }
